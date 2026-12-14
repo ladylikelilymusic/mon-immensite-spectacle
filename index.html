@@ -132,14 +132,11 @@ body.intro{overflow:hidden}
 .galerie figure{break-inside:avoid;margin-bottom:1rem;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in}
 .galerie img{width:100%;transition:transform .6s}
 .galerie figure:hover img{transform:scale(1.05)}
-.galerie .mosaique{column-span:all;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.6rem}
-.galerie .mosaique figure{margin:0;break-inside:auto;height:270px}
-.galerie .mosaique figure.grand{grid-column:1/-1;height:540px}
-.galerie .mosaique img{width:100%;height:100%;object-fit:cover;display:block}
-.galerie .mosaique figure.portrait{height:auto;display:flex;justify-content:center;background:rgba(0,0,0,.35)}
-.galerie .mosaique figure.portrait img{width:auto;height:auto;max-width:100%;max-height:720px;object-fit:contain}
-@media(max-width:860px){.galerie .mosaique{grid-template-columns:repeat(2,1fr)}.galerie .mosaique figure{height:200px}.galerie .mosaique figure.grand{height:320px}.galerie .mosaique figure.portrait{height:auto}}
-@media(max-width:520px){.galerie .mosaique{grid-template-columns:1fr}.galerie .mosaique figure,.galerie .mosaique figure.grand{height:260px}}
+.galerie .mosaique{column-span:all;display:block;margin-bottom:1.6rem}
+.galerie .mosaique .rang{display:flex;gap:1rem;margin-bottom:1rem;align-items:stretch}
+.galerie .mosaique figure{flex-basis:0;min-width:0;margin:0;break-inside:auto;overflow:hidden;border-radius:14px}
+.galerie .mosaique img{width:100%;height:100%;display:block;object-fit:cover}
+@media(max-width:700px){.galerie .mosaique .rang{flex-direction:column}.galerie .mosaique figure{flex:none!important}.galerie .mosaique img{height:auto}}
 .galerie .titre7bis{column-span:all;margin:2.6rem 0 1.4rem}
 .galerie .titre7bis .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--glace);margin:0 0 .5rem}
 .galerie .titre7bis h3{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.3rem);margin:0}
@@ -335,26 +332,42 @@ footer a{color:var(--glace)}
       <figure class="rv"><img src="img/citadelle-5.jpg" alt="Citadelle de papier, gros plan" decoding="async"><figcaption>Citadelle · gros plan</figcaption></figure>
       <div class="titre7bis rv"><p class="kicker">Au plateau · Décembre 2026</p><h3>Recherche visuelle au 7 bis : papier, maquette, ombre et marionnette</h3></div>
       <div class="mosaique">
-        <figure class="rv grand"><img src="img/residence-7bis-18.jpg" alt="Points de lumière turquoise flous autour d'un éclat blanc" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-17.jpg" alt="Points de lumière turquoise et ombres de feuillages" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-22.jpg" alt="Lily de profil dans la lumière turquoise, tenue par la manipulatrice" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-08.jpg" alt="Orianne et Lily sous les projections de végétaux et de papier découpé" style="object-position:center" decoding="async"></figure>
-        <figure class="rv grand"><img src="img/residence-7bis-05.jpg" alt="Le face-à-face avec Lily dans un halo de lumière" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-16.jpg" alt="Lily dans une lumière bleue, cheveux clairs sur fond noir" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-09.jpg" alt="Lily en ombre bleue derrière un tulle" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-03.jpg" alt="Orianne, main tendue vers la marionnette manipulée à vue" style="object-position:center" decoding="async"></figure>
-        <figure class="rv grand"><img src="img/residence-7bis-11.jpg" alt="Lily contre un pied noir, devant un drap" style="object-position:50% 30%" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-04.jpg" alt="Mains posées contre la toile, la marionnette en transparence" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-06.jpg" alt="Musique live et marionnette : Orianne à la guitare, Lily manipulée à vue" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-07.jpg" alt="Le dédoublement : la marionnette entre la manipulatrice et Orianne" style="object-position:center" decoding="async"></figure>
-        <figure class="rv grand"><img src="img/residence-7bis-12.jpg" alt="Orianne et Lily sous le drap" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-10.jpg" alt="Orianne et Lily dans la projection de végétaux colorés" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-19.jpg" alt="Papiers découpés et ombres de coraux et de silhouettes" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-13.jpg" alt="Lily à genoux parmi des coraux de papier découpé" style="object-position:center" decoding="async"></figure>
-        <figure class="rv grand portrait"><img src="img/residence-7bis-21.jpg" alt="Lily allongée sur le côté, le regard tourné vers nous" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-14.jpg" alt="Lily regarde un corail de papier découpé" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-15.jpg" alt="Orianne et Lily côte à côte, le regard tourné vers la marionnette" style="object-position:center" decoding="async"></figure>
-        <figure class="rv"><img src="img/residence-7bis-20.jpg" alt="Coraux de papier découpé éclairés sur fond noir" style="object-position:50% 40%" decoding="async"></figure>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.775"><img src="img/residence-7bis-18.jpg" alt="Points de lumière turquoise flous autour d'un éclat blanc" width="1800" height="1014" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.779"><img src="img/residence-7bis-17.jpg" alt="Points de lumière turquoise et ombres de feuillages" width="1800" height="1012" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.779"><img src="img/residence-7bis-22.jpg" alt="Lily de profil dans la lumière turquoise, tenue par la manipulatrice" width="1800" height="1012" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.795"><img src="img/residence-7bis-08.jpg" alt="Orianne et Lily sous les projections de végétaux et de papier découpé" width="1800" height="1003" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.795"><img src="img/residence-7bis-16.jpg" alt="Lily dans une lumière bleue, cheveux clairs sur fond noir" width="1800" height="1003" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.793"><img src="img/residence-7bis-05.jpg" alt="Le face-à-face avec Lily dans un halo de lumière" width="1800" height="1004" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.861"><img src="img/residence-7bis-09.jpg" alt="Lily en ombre bleue derrière un tulle" width="1800" height="967" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.779"><img src="img/residence-7bis-03.jpg" alt="Orianne, main tendue vers la marionnette manipulée à vue" width="1800" height="1012" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.779"><img src="img/residence-7bis-04.jpg" alt="Mains posées contre la toile, la marionnette en transparence" width="1800" height="1012" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.809"><img src="img/residence-7bis-06.jpg" alt="Musique live et marionnette : Orianne à la guitare, Lily manipulée à vue" width="1800" height="995" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.777"><img src="img/residence-7bis-11.jpg" alt="Lily contre un pied noir, devant un drap" width="1800" height="1013" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.791"><img src="img/residence-7bis-07.jpg" alt="Le dédoublement : la marionnette entre la manipulatrice et Orianne" width="1800" height="1005" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.779"><img src="img/residence-7bis-10.jpg" alt="Orianne et Lily dans la projection de végétaux colorés" width="1800" height="1012" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.777"><img src="img/residence-7bis-19.jpg" alt="Papiers découpés et ombres de coraux et de silhouettes" width="1800" height="1013" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.765"><img src="img/residence-7bis-13.jpg" alt="Lily à genoux parmi des coraux de papier découpé" width="1800" height="1020" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:1.782"><img src="img/residence-7bis-12.jpg" alt="Orianne et Lily sous le drap" width="1800" height="1010" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:0.601"><img src="img/residence-7bis-21.jpg" alt="Lily allongée sur le côté, le regard tourné vers nous" width="1009" height="1678" decoding="async"></figure>
+        </div>
+        <div class="rang">
+          <figure class="rv" style="flex-grow:0.562"><img src="img/residence-7bis-14.jpg" alt="Lily regarde un corail de papier découpé" width="934" height="1662" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:1.789"><img src="img/residence-7bis-15.jpg" alt="Orianne et Lily côte à côte, le regard tourné vers la marionnette" width="1800" height="1006" decoding="async"></figure>
+          <figure class="rv" style="flex-grow:0.810"><img src="img/residence-7bis-20.jpg" alt="Coraux de papier découpé éclairés sur fond noir" width="1800" height="2222" decoding="async"></figure>
+        </div>
       </div>
       <div class="recherche rv"><p class="kicker">Décembre 2026 · Plateau du 7 bis, Saint-Brieuc</p><h3>Premières recherches au plateau</h3><p class="intro">Ces deux journées de résidence à Saint-Brieuc ont permis d’expérimenter les premières pistes dramaturgiques, scénographiques et plastiques du spectacle, en collaboration avec la marionnettiste Kim Dutour.</p><div class="axes"><div><h4>Le dédoublement du personnage</h4><p>Explorer la relation entre l’interprète et la marionnette, deux incarnations d’un même personnage. Interroger la manière dont elles se rencontrent, se dissocient et se prolongent l’une dans l’autre.</p></div><div><h4>La marionnette et son autonomie</h4><p>Expérimenter la manipulation, le mouvement, le regard et la présence de Lily au plateau. Lui donner progressivement une existence propre et développer son interaction avec les éléments scénographiques.</p></div><div><h4>Le dialogue entre musique et marionnette</h4><p>Rechercher une complémentarité entre le jeu musical en direct et la manipulation. Expérimenter la circulation des rôles entre les deux interprètes et les possibilités de narration simultanée.</p></div><div><h4>Les frontières entre réel et imaginaire</h4><p>Travailler les transparences, les tulles, les apparitions et les disparitions. Imaginer des passages sensibles entre les différents espaces du récit, entre le monde extérieur et l’intimité de Lily.</p></div><div><h4>De la matière à l’image</h4><p>Faire dialoguer marionnettes en volume, papiers découpés, ombres portées et projections vidéo. Explorer les changements d’échelle et les possibilités de transformation d’une même figure.</p></div><div><h4>La construction d’un paysage intérieur</h4><p>Développer un univers plastique singulier, à mi-chemin entre le monde aquatique et aérien. Un espace organique et mouvant, façonné par la sensibilité de Lily, dans lequel elle peut progressivement devenir actrice de son propre imaginaire.</p></div></div></div>
     </div>
