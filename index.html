@@ -136,7 +136,9 @@ body.intro{overflow:hidden}
 .galerie .mosaique figure{margin:0;break-inside:auto;height:270px}
 .galerie .mosaique figure.grand{grid-column:1/-1;height:540px}
 .galerie .mosaique img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:860px){.galerie .mosaique{grid-template-columns:repeat(2,1fr)}.galerie .mosaique figure{height:200px}.galerie .mosaique figure.grand{height:320px}}
+.galerie .mosaique figure.portrait{height:auto;display:flex;justify-content:center;background:rgba(0,0,0,.35)}
+.galerie .mosaique figure.portrait img{width:auto;height:auto;max-width:100%;max-height:720px;object-fit:contain}
+@media(max-width:860px){.galerie .mosaique{grid-template-columns:repeat(2,1fr)}.galerie .mosaique figure{height:200px}.galerie .mosaique figure.grand{height:320px}.galerie .mosaique figure.portrait{height:auto}}
 @media(max-width:520px){.galerie .mosaique{grid-template-columns:1fr}.galerie .mosaique figure,.galerie .mosaique figure.grand{height:260px}}
 .galerie .titre7bis{column-span:all;margin:2.6rem 0 1.4rem}
 .galerie .titre7bis .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--glace);margin:0 0 .5rem}
@@ -341,7 +343,7 @@ footer a{color:var(--glace)}
         <figure class="rv"><img src="img/residence-7bis-07.jpg" alt="Le dédoublement : la marionnette entre la manipulatrice et Orianne" style="object-position:center" decoding="async"></figure>
         <figure class="rv"><img src="img/residence-7bis-08.jpg" alt="Orianne et Lily sous les projections de végétaux et de papier découpé" style="object-position:center" decoding="async"></figure>
         <figure class="rv"><img src="img/residence-7bis-09.jpg" alt="Lily en ombre bleue derrière un tulle" style="object-position:center" decoding="async"></figure>
-        <figure class="rv grand"><img src="img/residence-7bis-21.jpg" alt="Lily allongée sur le côté, le regard tourné vers nous" style="object-position:35% 55%" decoding="async"></figure>
+        <figure class="rv grand portrait"><img src="img/residence-7bis-21.jpg" alt="Lily allongée sur le côté, le regard tourné vers nous" decoding="async"></figure>
         <figure class="rv"><img src="img/residence-7bis-10.jpg" alt="Orianne et Lily dans la projection de végétaux colorés" style="object-position:center" decoding="async"></figure>
         <figure class="rv"><img src="img/residence-7bis-13.jpg" alt="Lily à genoux parmi des coraux de papier découpé" style="object-position:center" decoding="async"></figure>
         <figure class="rv"><img src="img/residence-7bis-14.jpg" alt="Lily regarde un corail de papier découpé" style="object-position:center" decoding="async"></figure>
